@@ -5,7 +5,7 @@ struct UpdateTests {
     {
       "tag_name": "v0.4.0",
       "name": "GiGi 0.4.0",
-      "html_url": "https://github.com/Zovaris/GiGi/releases/tag/v0.4.0",
+      "html_url": "https://github.com/sthbryan/GiGi/releases/tag/v0.4.0",
       "draft": false,
       "prerelease": false,
       "published_at": "2026-09-21T10:00:00Z",
@@ -38,7 +38,7 @@ struct UpdateTests {
         let release = UpdatePayload.release(from: data)
         assert(release?.version == "0.4.0", "the tag becomes the release version")
         assert(release?.tag == "v0.4.0", "the raw tag is kept")
-        assert(release?.pageURL == "https://github.com/Zovaris/GiGi/releases/tag/v0.4.0", "the page comes from html_url")
+        assert(release?.pageURL == "https://github.com/sthbryan/GiGi/releases/tag/v0.4.0", "the page comes from html_url")
         assert(release?.assets.count == 1, "only the assets with a download url are kept")
         assert(release?.assets.first?.url == "https://example.com/GiGi.zip", "the asset url survives")
         assert(release?.assets.first?.size == 1234, "the asset size survives")
