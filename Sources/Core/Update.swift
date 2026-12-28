@@ -30,7 +30,7 @@ enum UpdateStatus: Equatable {
 }
 
 enum UpdateFeed {
-    static let repository = "Zovaris/GiGi"
+    static let repository = "sthbryan/GiGi"
     static let latestRelease = URL(string: "https://api.github.com/repos/\(repository)/releases/latest")!
 }
 

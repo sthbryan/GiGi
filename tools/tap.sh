@@ -3,7 +3,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-PROJECT="Zovaris/GiGi"
+PROJECT="sthbryan/GiGi"
 TAP="sthbryan/homebrew-tap"
 CASK="Casks/gigi.rb"
 
